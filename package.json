@@ -1,0 +1,35 @@
+{
+  "name": "stellar-orchestrator",
+  "version": "0.1.0",
+  "description": "Workflow orchestration over sandcastle: multi-stage sandboxed agent pipelines for engineering, research, writing, and any long-running task.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./inputs": "./src/core/inputs/index.ts",
+    "./patterns": "./src/core/patterns/index.ts"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example:bug-hunt": "tsx examples/bug-hunt.ts",
+    "example:research": "tsx examples/research.ts",
+    "example:writing": "tsx examples/writing.ts"
+  },
+  "dependencies": {
+    "@ai-hero/sandcastle": "^0.5.11",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
